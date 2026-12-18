@@ -4,7 +4,7 @@
 
 MoneyWise is a mobile-friendly, browser-based personal finance tracker designed to help students record pocket money received and daily expenses, understand spending habits by category, and stay on track toward a savings goal with a target date.
 
-- **Live Demo:** [Add your Vercel / GitHub Pages link here]
+- **Live Demo:** [https://moneywise-gamma.vercel.app/]
 - **Demo Video (2–3 min):** [Add your Unlisted YouTube / Google Drive link here]
 
 ---
